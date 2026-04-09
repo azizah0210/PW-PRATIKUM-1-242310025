@@ -1,0 +1,114 @@
+body {
+    font-family: "Times New Roman";
+}
+
+/* TITLE */
+.title {
+    margin: 0;
+}
+
+.author {
+    margin: 0;
+}
+
+.nama {
+    color: green;
+}
+
+/* LINE */
+.line {
+    border-top: 2px solid black;
+}
+
+/* IMAGE */
+.img-center {
+    display: flex;
+    justify-content: center;
+}
+
+.img-atom {
+    width: 550px;
+}
+
+/* TEXT */
+.bg-aqua {
+    background-color: aqua;
+}
+
+.bg-greenyellow {
+    background-color: greenyellow;
+}
+
+.mono {
+    font-family: monospace;
+}
+
+.formula {
+    font-family: monospace;
+    background-color: purple;
+    color: white;
+}
+
+/* TABLE */
+.table-center {
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    border-collapse: collapse;
+    text-align: center;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+/* HEADER TABLE */
+.thead {
+    background-color: #1e73be;
+    color: white;
+}
+
+/* SECTION */
+.underline {
+    text-decoration: underline;
+}
+
+/* ATOM BOX */
+.atom-box {
+    display: flex;
+    align-items: center;
+}
+
+.symbol {
+    background-color: yellow;
+    padding: 10px;
+    margin-right: 10px;
+}
+
+.desc p {
+    margin: 5px;
+}
+
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+.orange {
+    color: orange;
+}
+
+/* SHARE */
+.share {
+    display: flex;
+    gap: 10px;
+}
+
+.share img {
+    width: 100px;
+}
